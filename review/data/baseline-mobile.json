@@ -1,0 +1,423 @@
+{
+  "mode": "mobile",
+  "viewport": [
+    780,
+    360
+  ],
+  "target": "http://127.0.0.1:7341",
+  "errors": [],
+  "warnings": [
+    "using deprecated parameters for the initialization function; pass a single object instead"
+  ],
+  "failedRequests": [],
+  "inputs": {
+    "start": {
+      "s": 138,
+      "speed": 1,
+      "heading": -0.11431138962507248,
+      "y": -1.656000018119812,
+      "cross": 16.185667037963867,
+      "audio": false,
+      "chunkCount": 9,
+      "geometry": 84,
+      "texture": 31,
+      "fps": 60,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "view": "follow",
+      "weather": "clear"
+    },
+    "touchHeld": 2,
+    "touch": {
+      "s": 141.3741455078125,
+      "speed": 4.1549164517910535,
+      "heading": -0.1145036518573761,
+      "y": -1.6802570819854736,
+      "cross": 17.091703414916992,
+      "audio": true,
+      "chunkCount": 9,
+      "geometry": 84,
+      "texture": 36,
+      "fps": 0.7860605266605528,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "view": "follow",
+      "weather": "clear"
+    },
+    "touchReleased": 0
+  },
+  "captures": [
+    "mobile-00-menu.png",
+    "mobile-landscape-touch.png"
+  ],
+  "downloads": [
+    {
+      "url": "/river.css",
+      "decoded": 9127,
+      "transfer": 9427,
+      "ms": 54
+    },
+    {
+      "url": "/js/game.js",
+      "decoded": 6594,
+      "transfer": 6894,
+      "ms": 26
+    },
+    {
+      "url": "/assets/cover.webp",
+      "decoded": 523006,
+      "transfer": 523306,
+      "ms": 177
+    },
+    {
+      "url": "/assets/fonts/title.ttf",
+      "decoded": 89324,
+      "transfer": 89624,
+      "ms": 160
+    },
+    {
+      "url": "/js/play.js",
+      "decoded": 4868,
+      "transfer": 5168,
+      "ms": 98
+    },
+    {
+      "url": "/js/river.js",
+      "decoded": 2227,
+      "transfer": 2527,
+      "ms": 43
+    },
+    {
+      "url": "/js/environment.js",
+      "decoded": 3984,
+      "transfer": 4284,
+      "ms": 40
+    },
+    {
+      "url": "/js/boat.js",
+      "decoded": 4567,
+      "transfer": 4867,
+      "ms": 40
+    },
+    {
+      "url": "/js/spray.js",
+      "decoded": 1602,
+      "transfer": 1902,
+      "ms": 40
+    },
+    {
+      "url": "/js/forest.js",
+      "decoded": 8315,
+      "transfer": 8615,
+      "ms": 40
+    },
+    {
+      "url": "/js/camera.js",
+      "decoded": 2964,
+      "transfer": 3264,
+      "ms": 39
+    },
+    {
+      "url": "/js/weather.js",
+      "decoded": 2998,
+      "transfer": 3298,
+      "ms": 45
+    },
+    {
+      "url": "/js/photo.js",
+      "decoded": 540,
+      "transfer": 840,
+      "ms": 47
+    },
+    {
+      "url": "/js/audio.js",
+      "decoded": 2936,
+      "transfer": 3236,
+      "ms": 45
+    },
+    {
+      "url": "/vendor/three.js",
+      "decoded": 691648,
+      "transfer": 691948,
+      "ms": 53
+    },
+    {
+      "url": "/vendor/rapier.js",
+      "decoded": 2407199,
+      "transfer": 2407499,
+      "ms": 180
+    },
+    {
+      "url": "/js/assets.js",
+      "decoded": 59,
+      "transfer": 359,
+      "ms": 42
+    },
+    {
+      "url": "/vendor/loaders/GLTFLoader.js",
+      "decoded": 110273,
+      "transfer": 110573,
+      "ms": 69
+    },
+    {
+      "url": "/vendor/loaders/DRACOLoader.js",
+      "decoded": 13699,
+      "transfer": 13999,
+      "ms": 54
+    },
+    {
+      "url": "/vendor/loaders/KTX2Loader.js",
+      "decoded": 27164,
+      "transfer": 27464,
+      "ms": 52
+    },
+    {
+      "url": "/vendor/libs/meshopt_decoder.module.js",
+      "decoded": 29256,
+      "transfer": 29556,
+      "ms": 53
+    },
+    {
+      "url": "/js/water.js",
+      "decoded": 7385,
+      "transfer": 7685,
+      "ms": 69
+    },
+    {
+      "url": "/vendor/utils/WorkerPool.js",
+      "decoded": 1712,
+      "transfer": 2012,
+      "ms": 76
+    },
+    {
+      "url": "/vendor/libs/zstddec.module.js",
+      "decoded": 39754,
+      "transfer": 40054,
+      "ms": 80
+    },
+    {
+      "url": "/vendor/libs/ktx-parse.module.js",
+      "decoded": 19440,
+      "transfer": 19740,
+      "ms": 84
+    },
+    {
+      "url": "/vendor/math/ColorSpaces.js",
+      "decoded": 2462,
+      "transfer": 2762,
+      "ms": 85
+    },
+    {
+      "url": "/vendor/utils/BufferGeometryUtils.js",
+      "decoded": 31768,
+      "transfer": 32068,
+      "ms": 79
+    },
+    {
+      "url": "/assets/alps.webp",
+      "decoded": 789238,
+      "transfer": 789538,
+      "ms": 95
+    },
+    {
+      "url": "/assets/forest_ground_04_color.webp",
+      "decoded": 167082,
+      "transfer": 167382,
+      "ms": 76
+    },
+    {
+      "url": "/assets/raft.glb",
+      "decoded": 512516,
+      "transfer": 512816,
+      "ms": 89
+    },
+    {
+      "url": "/assets/rock_moss_set_01.glb",
+      "decoded": 156432,
+      "transfer": 156732,
+      "ms": 100
+    },
+    {
+      "url": "/assets/fern_02.glb",
+      "decoded": 83868,
+      "transfer": 84168,
+      "ms": 94
+    },
+    {
+      "url": "/assets/fir_tree_01.glb",
+      "decoded": 346808,
+      "transfer": 347108,
+      "ms": 115
+    },
+    {
+      "url": "/assets/pine_tree_01.glb",
+      "decoded": 357648,
+      "transfer": 357948,
+      "ms": 115
+    },
+    {
+      "url": "/vendor/libs/draco/draco_wasm_wrapper.js",
+      "decoded": 58456,
+      "transfer": 58756,
+      "ms": 18
+    },
+    {
+      "url": "/vendor/libs/draco/draco_decoder.wasm",
+      "decoded": 192420,
+      "transfer": 192720,
+      "ms": 19
+    },
+    {
+      "url": "/vendor/libs/basis/basis_transcoder.js",
+      "decoded": 57529,
+      "transfer": 57829,
+      "ms": 8
+    },
+    {
+      "url": "/vendor/libs/basis/basis_transcoder.wasm",
+      "decoded": 527333,
+      "transfer": 527633,
+      "ms": 23
+    },
+    {
+      "url": "/assets/fir_tree_01-0.webp",
+      "decoded": 44228,
+      "transfer": 44528,
+      "ms": 16
+    },
+    {
+      "url": "/assets/fir_tree_01-1.webp",
+      "decoded": 43188,
+      "transfer": 43488,
+      "ms": 13
+    },
+    {
+      "url": "/assets/pine_tree_01-0.webp",
+      "decoded": 57424,
+      "transfer": 57724,
+      "ms": 17
+    },
+    {
+      "url": "/assets/pine_tree_01-1.webp",
+      "decoded": 59592,
+      "transfer": 59892,
+      "ms": 21
+    },
+    {
+      "url": "/assets/fir_sapling-0.webp",
+      "decoded": 86274,
+      "transfer": 86574,
+      "ms": 21
+    },
+    {
+      "url": "/assets/fir_sapling-1.webp",
+      "decoded": 84280,
+      "transfer": 84580,
+      "ms": 21
+    },
+    {
+      "url": "/assets/jacaranda_tree-0.webp",
+      "decoded": 118952,
+      "transfer": 119252,
+      "ms": 67
+    },
+    {
+      "url": "/assets/jacaranda_tree-1.webp",
+      "decoded": 135512,
+      "transfer": 135812,
+      "ms": 73
+    },
+    {
+      "url": "/assets/forest_ground_04_rough.webp",
+      "decoded": 11532,
+      "transfer": 11832,
+      "ms": 65
+    },
+    {
+      "url": "/assets/aerial_rocks_02_color.webp",
+      "decoded": 155046,
+      "transfer": 155346,
+      "ms": 65
+    },
+    {
+      "url": "/assets/forest_ground_04_normal.webp",
+      "decoded": 195444,
+      "transfer": 195744,
+      "ms": 74
+    },
+    {
+      "url": "/assets/aerial_rocks_02_normal.webp",
+      "decoded": 177394,
+      "transfer": 177694,
+      "ms": 68
+    },
+    {
+      "url": "/assets/aerial_rocks_02_rough.webp",
+      "decoded": 25052,
+      "transfer": 25352,
+      "ms": 74
+    },
+    {
+      "url": "/assets/audio/river.mp3",
+      "decoded": 160539,
+      "transfer": 160839,
+      "ms": 74
+    },
+    {
+      "url": "/assets/audio/wind.mp3",
+      "decoded": 160697,
+      "transfer": 160997,
+      "ms": 100
+    },
+    {
+      "url": "/assets/audio/birds.mp3",
+      "decoded": 192513,
+      "transfer": 192813,
+      "ms": 151
+    },
+    {
+      "url": "/assets/audio/rain.mp3",
+      "decoded": 210591,
+      "transfer": 210891,
+      "ms": 148
+    },
+    {
+      "url": "/assets/audio/rapids.mp3",
+      "decoded": 128565,
+      "transfer": 128865,
+      "ms": 100
+    },
+    {
+      "url": "/assets/audio/waterfall.mp3",
+      "decoded": 88650,
+      "transfer": 88950,
+      "ms": 97
+    },
+    {
+      "url": "/assets/audio/paddle.mp3",
+      "decoded": 7984,
+      "transfer": 8284,
+      "ms": 163
+    },
+    {
+      "url": "/assets/audio/wood.mp3",
+      "decoded": 10074,
+      "transfer": 10374,
+      "ms": 164
+    }
+  ],
+  "raf": {
+    "s": 147.535888671875,
+    "speed": 3.751301520990603,
+    "heading": -0.11242316663265228,
+    "y": -2.0197863578796387,
+    "cross": 18.832571029663086,
+    "audio": true,
+    "chunkCount": 9,
+    "geometry": 85,
+    "texture": 36,
+    "fps": 0.6122573930080208,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "view": "follow",
+    "weather": "clear"
+  },
+  "byteTotal": 9447732
+}

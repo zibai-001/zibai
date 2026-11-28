@@ -1,0 +1,1266 @@
+{
+  "isMobile": false,
+  "errors": [],
+  "warnings": [
+    "using deprecated parameters for the initialization function; pass a single object instead"
+  ],
+  "responses": [],
+  "traces": [
+    {
+      "t": 0.96,
+      "s": 140.047119140625,
+      "x": 11.103979110717773,
+      "y": -0.8917404413223267,
+      "rotation": [
+        0.04160549119114876,
+        -0.15021520853042603,
+        -0.011427918449044228,
+        0.9877113699913025
+      ],
+      "speed": 2.3888288000440387,
+      "fall": 149,
+      "fps": 0.1923187876223628,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 0,
+      "frames": 4,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 31064436,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 1.2967000000000009,
+      "s": 140.82785034179688,
+      "x": 11.328229904174805,
+      "y": -0.9071852564811707,
+      "rotation": [
+        0.052793651819229126,
+        -0.14768856763839722,
+        0.0008742723148316145,
+        0.9876234531402588
+      ],
+      "speed": 2.520574265655599,
+      "fall": 149,
+      "fps": 0.6896789544467056,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 1,
+      "frames": 6,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 32736299,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 1.616700000000001,
+      "s": 141.71116638183594,
+      "x": 11.570585250854492,
+      "y": -0.9118434190750122,
+      "rotation": [
+        0.07788074761629105,
+        -0.03117101825773716,
+        0.0019726771861314774,
+        0.9964732527732849
+      ],
+      "speed": 2.9070766993048154,
+      "fall": 149,
+      "fps": 0.6896789544467056,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 1,
+      "frames": 7,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 33806675,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 1.936700000000001,
+      "s": 142.58892822265625,
+      "x": 11.826902389526367,
+      "y": -0.8969586491584778,
+      "rotation": [
+        0.11670654267072678,
+        0.05944278463721275,
+        0.022058095782995224,
+        0.9911404848098755
+      ],
+      "speed": 2.891801519857833,
+      "fall": 149,
+      "fps": 0.8612522607871838,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 1,
+      "frames": 8,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 34862027,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 2.256700000000001,
+      "s": 143.4618682861328,
+      "x": 12.092535972595215,
+      "y": -0.8702059388160706,
+      "rotation": [
+        0.13502690196037292,
+        0.10205347090959549,
+        0.004296223632991314,
+        0.9855629801750183
+      ],
+      "speed": 2.897456991100783,
+      "fall": 149,
+      "fps": 0.8612522607871838,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 1,
+      "frames": 9,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 36373823,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 2.5767000000000007,
+      "s": 144.3861541748047,
+      "x": 12.378166198730469,
+      "y": -0.9249029159545898,
+      "rotation": [
+        0.08601289987564087,
+        0.05841319262981415,
+        0.07401462644338608,
+        0.9918223023414612
+      ],
+      "speed": 3.348594969228315,
+      "fall": 149,
+      "fps": 0.5085047418067176,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 2,
+      "frames": 10,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 28028393,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 2.8967000000000005,
+      "s": 145.46104431152344,
+      "x": 12.699813842773438,
+      "y": -0.893704354763031,
+      "rotation": [
+        0.19556613266468048,
+        -0.11324670910835266,
+        0.019009148702025414,
+        0.9739444255828857
+      ],
+      "speed": 3.61167988326759,
+      "fall": 149,
+      "fps": 0.5085047418067176,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 2,
+      "frames": 11,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 28810393,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 3.2167000000000003,
+      "s": 146.61888122558594,
+      "x": 13.076140403747559,
+      "y": -0.8281450271606445,
+      "rotation": [
+        0.22579346597194672,
+        -0.23288100957870483,
+        0.001165515510365367,
+        0.9459294080734253
+      ],
+      "speed": 3.6974882759068355,
+      "fall": 149,
+      "fps": 0.3234623408969612,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 2,
+      "frames": 12,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 29705069,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 3.5367,
+      "s": 147.74403381347656,
+      "x": 13.445054054260254,
+      "y": -0.9061532020568848,
+      "rotation": [
+        0.08700621128082275,
+        -0.3337951898574829,
+        0.056968871504068375,
+        0.9368911981582642
+      ],
+      "speed": 3.7773896879845146,
+      "fall": 149,
+      "fps": 0.20067426553218798,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 2,
+      "frames": 13,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 30631081,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 3.8567,
+      "s": 148.87437438964844,
+      "x": 13.814414024353027,
+      "y": -1.3892658948898315,
+      "rotation": [
+        -0.24670973420143127,
+        -0.37795305252075195,
+        0.035292044281959534,
+        0.8916503190994263
+      ],
+      "speed": 3.808472263910399,
+      "fall": 149,
+      "fps": 0.227283058320833,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 3,
+      "frames": 14,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 22899200,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 4.360100000000002,
+      "s": 150.65342712402344,
+      "x": 14.353707313537598,
+      "y": -3.7032158374786377,
+      "rotation": [
+        -0.5817652940750122,
+        -0.4217214584350586,
+        0.06603360921144485,
+        0.6923436522483826
+      ],
+      "speed": 3.8870113082962967,
+      "fall": 149,
+      "fps": 0.28303755908409056,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 16,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23109224,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    {
+      "t": 4.680100000000002,
+      "s": 153.7111053466797,
+      "x": 16.104684829711914,
+      "y": -3.362680435180664,
+      "rotation": [
+        0,
+        -0.18724657595157623,
+        0,
+        0.9823129773139954
+      ],
+      "speed": 2.4030639413048314,
+      "fall": 149,
+      "fps": 0.28303755908409056,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 17,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23061330,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    }
+  ],
+  "inputs": {
+    "start": {
+      "t": 0,
+      "s": 138,
+      "x": 10.524946212768555,
+      "y": -0.8466339707374573,
+      "rotation": [
+        0,
+        -0.14658281207084656,
+        0,
+        0.9891984462738037
+      ],
+      "speed": 2.038890077788865,
+      "fall": 149,
+      "fps": 60,
+      "tier": "low",
+      "hits": 0,
+      "strokes": 0,
+      "frames": 1,
+      "model": {
+        "geometries": 68,
+        "textures": 48
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 40245019,
+      "audio": false,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    "ended": {
+      "t": 4.680100000000002,
+      "s": 153.7111053466797,
+      "x": 16.104684829711914,
+      "y": -3.362680435180664,
+      "rotation": [
+        0,
+        -0.18724657595157623,
+        0,
+        0.9823129773139954
+      ],
+      "speed": 2.4030639413048314,
+      "fall": 149,
+      "fps": 0.28303755908409056,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 17,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23061330,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    "pilot": {
+      "t": 5.320100000000003,
+      "s": 155.29066467285156,
+      "x": 16.679229736328125,
+      "y": -3.4134716987609863,
+      "rotation": [
+        0.07747536897659302,
+        -0.1876724362373352,
+        0.011924859136343002,
+        0.9790987968444824
+      ],
+      "speed": 2.7233162359122773,
+      "fall": 149,
+      "fps": 0.8219403271322498,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 19,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23110584,
+      "audio": true,
+      "mode": "pilot",
+      "weather": "clear"
+    },
+    "follow": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 22839696,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    "clouds": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 22839696,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clouds"
+    },
+    "rain": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 22839696,
+      "audio": true,
+      "mode": "follow",
+      "weather": "rain"
+    },
+    "mist": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23020691,
+      "audio": true,
+      "mode": "follow",
+      "weather": "mist"
+    },
+    "dusk": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23020691,
+      "audio": true,
+      "mode": "follow",
+      "weather": "dusk"
+    },
+    "clear": {
+      "t": 5.960100000000003,
+      "s": 156.96240234375,
+      "x": 17.296836853027344,
+      "y": -3.3629558086395264,
+      "rotation": [
+        0.11674686521291733,
+        -0.1872161477804184,
+        -0.009075709618628025,
+        0.975314199924469
+      ],
+      "speed": 2.8821390288351916,
+      "fall": 149,
+      "fps": 0.30458089668615945,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 21,
+      "model": {
+        "geometries": 69,
+        "textures": 50
+      },
+      "activeChunks": 7,
+      "colliders": 78,
+      "heap": 23020691,
+      "audio": true,
+      "mode": "follow",
+      "weather": "clear"
+    },
+    "paused": true,
+    "pauseFixed": true,
+    "hide": true,
+    "download": "RIVER-0427-160m.png"
+  },
+  "readyMs": 8995,
+  "memory": [
+    {
+      "t": 9.78009999999999,
+      "s": 0,
+      "x": 19.721250534057617,
+      "y": -0.003000000026077032,
+      "rotation": [
+        0,
+        -0.027267564088106155,
+        0,
+        0.9996281862258911
+      ],
+      "speed": 0.7262266986520791,
+      "fall": -131.25205424427986,
+      "fps": 0.7500375018750932,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 36,
+      "model": {
+        "geometries": 66,
+        "textures": 46
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 33652547,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 9.796799999999987,
+      "s": 300,
+      "x": 17.525686264038086,
+      "y": -4.236987113952637,
+      "rotation": [
+        0,
+        0.08974648267030716,
+        0,
+        0.9959646463394165
+      ],
+      "speed": 0.7162173855964498,
+      "fall": 434.1924810721539,
+      "fps": 0.7500375018750932,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 37,
+      "model": {
+        "geometries": 71,
+        "textures": 52
+      },
+      "activeChunks": 7,
+      "colliders": 75,
+      "heap": 44224915,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 10.116799999999987,
+      "s": 1000,
+      "x": -34.62481689453125,
+      "y": -13.316289901733398,
+      "rotation": [
+        0,
+        0.027745598927140236,
+        0,
+        0.9996150732040405
+      ],
+      "speed": 0.8543571440059994,
+      "fall": 1064.5784068997018,
+      "fps": 0.7500375018750932,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 38,
+      "model": {
+        "geometries": 64,
+        "textures": 38
+      },
+      "activeChunks": 7,
+      "colliders": 82,
+      "heap": 37399490,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 10.436799999999987,
+      "s": 5000,
+      "x": 20.16460609436035,
+      "y": -71.57489013671875,
+      "rotation": [
+        0,
+        0.11854399740695953,
+        0,
+        0.9929488301277161
+      ],
+      "speed": 0.7273288295872263,
+      "fall": 4943.8028727215715,
+      "fps": 0.7500375018750932,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 39,
+      "model": {
+        "geometries": 66,
+        "textures": 42
+      },
+      "activeChunks": 7,
+      "colliders": 80,
+      "heap": 38948602,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 10.756799999999988,
+      "s": 10000,
+      "x": 13.979475021362305,
+      "y": -140.3358917236328,
+      "rotation": [
+        0,
+        0.13253921270370483,
+        0,
+        0.9911777973175049
+      ],
+      "speed": 0.8204367384702229,
+      "fall": 10083.14297463419,
+      "fps": 1.5484670176525257,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 40,
+      "model": {
+        "geometries": 61,
+        "textures": 38
+      },
+      "activeChunks": 7,
+      "colliders": 84,
+      "heap": 69028218,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 11.076799999999988,
+      "s": 500,
+      "x": 7.090850830078125,
+      "y": -7.976422309875488,
+      "rotation": [
+        0,
+        -0.140508770942688,
+        0,
+        0.9900794625282288
+      ],
+      "speed": 0.7011833030023735,
+      "fall": 434.1924810721539,
+      "fps": 1.5484670176525257,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 41,
+      "model": {
+        "geometries": 63,
+        "textures": 42
+      },
+      "activeChunks": 7,
+      "colliders": 79,
+      "heap": 52272434,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    },
+    {
+      "t": 11.396799999999988,
+      "s": 0,
+      "x": 19.721250534057617,
+      "y": -0.003000000026077032,
+      "rotation": [
+        0,
+        -0.027267564088106155,
+        0,
+        0.9996281862258911
+      ],
+      "speed": 0.7262266986520791,
+      "fall": -131.25205424427986,
+      "fps": 1.5484670176525257,
+      "tier": "low",
+      "hits": 1,
+      "strokes": 4,
+      "frames": 42,
+      "model": {
+        "geometries": 65,
+        "textures": 44
+      },
+      "activeChunks": 7,
+      "colliders": 76,
+      "heap": 32413034,
+      "audio": true,
+      "mode": "free",
+      "weather": "clear"
+    }
+  ],
+  "resources": [
+    [
+      "/river.css",
+      9098,
+      9398,
+      74
+    ],
+    [
+      "/js/game.js",
+      7538,
+      7838,
+      82
+    ],
+    [
+      "/assets/cover.webp",
+      523006,
+      523306,
+      174
+    ],
+    [
+      "/assets/fonts/title.ttf",
+      89324,
+      89624,
+      156
+    ],
+    [
+      "/js/play.js",
+      4757,
+      5057,
+      100
+    ],
+    [
+      "/js/river.js",
+      9670,
+      9970,
+      54
+    ],
+    [
+      "/js/environment.js",
+      6928,
+      7228,
+      53
+    ],
+    [
+      "/js/boat.js",
+      8970,
+      9270,
+      53
+    ],
+    [
+      "/js/forest.js",
+      15646,
+      15946,
+      54
+    ],
+    [
+      "/js/spray.js",
+      3984,
+      4284,
+      58
+    ],
+    [
+      "/js/wildlife.js",
+      3374,
+      3674,
+      58
+    ],
+    [
+      "/js/camera.js",
+      3005,
+      3305,
+      66
+    ],
+    [
+      "/js/audio.js",
+      2936,
+      3236,
+      73
+    ],
+    [
+      "/js/weather.js",
+      2898,
+      3198,
+      73
+    ],
+    [
+      "/js/photo.js",
+      540,
+      840,
+      66
+    ],
+    [
+      "/vendor/three.js",
+      691648,
+      691948,
+      91
+    ],
+    [
+      "/js/assets.js",
+      59,
+      359,
+      27
+    ],
+    [
+      "/js/water.js",
+      13936,
+      14236,
+      27
+    ],
+    [
+      "/js/sky.js",
+      2085,
+      2385,
+      27
+    ],
+    [
+      "/vendor/loaders/GLTFLoader.js",
+      110273,
+      110573,
+      31
+    ],
+    [
+      "/vendor/rapier.js",
+      2407199,
+      2407499,
+      107
+    ],
+    [
+      "/vendor/loaders/DRACOLoader.js",
+      13699,
+      13999,
+      34
+    ],
+    [
+      "/vendor/loaders/KTX2Loader.js",
+      27164,
+      27464,
+      91
+    ],
+    [
+      "/vendor/libs/meshopt_decoder.module.js",
+      29256,
+      29556,
+      34
+    ],
+    [
+      "/js/paddler.js",
+      6437,
+      6737,
+      91
+    ],
+    [
+      "/js/woodland.js",
+      2374,
+      2674,
+      90
+    ],
+    [
+      "/vendor/utils/BufferGeometryUtils.js",
+      31768,
+      32068,
+      70
+    ],
+    [
+      "/vendor/utils/WorkerPool.js",
+      1712,
+      2012,
+      8
+    ],
+    [
+      "/vendor/libs/ktx-parse.module.js",
+      19440,
+      19740,
+      11
+    ],
+    [
+      "/vendor/math/ColorSpaces.js",
+      2462,
+      2762,
+      10
+    ],
+    [
+      "/vendor/libs/zstddec.module.js",
+      39754,
+      40054,
+      11
+    ],
+    [
+      "/assets/valley-sky.webp",
+      83130,
+      83430,
+      46
+    ],
+    [
+      "/assets/alps.webp",
+      789238,
+      789538,
+      72
+    ],
+    [
+      "/assets/forest_ground_04_color.webp",
+      167082,
+      167382,
+      54
+    ],
+    [
+      "/assets/shudu_lake.webp",
+      177908,
+      178208,
+      72
+    ],
+    [
+      "/assets/kayak.glb",
+      562900,
+      563200,
+      24
+    ],
+    [
+      "/assets/rock_moss_set_01.glb",
+      156432,
+      156732,
+      34
+    ],
+    [
+      "/assets/fern_02.glb",
+      83868,
+      84168,
+      32
+    ],
+    [
+      "/assets/fir_tree_01.glb",
+      346808,
+      347108,
+      25
+    ],
+    [
+      "/assets/pine_tree_01.glb",
+      357648,
+      357948,
+      40
+    ],
+    [
+      "/assets/needle-sprays.webp",
+      63946,
+      64246,
+      28
+    ],
+    [
+      "/assets/fir_tree_01-0.webp",
+      44228,
+      44528,
+      38
+    ],
+    [
+      "/assets/fir_tree_01-1.webp",
+      43188,
+      43488,
+      38
+    ],
+    [
+      "/assets/pine_tree_01-0.webp",
+      57424,
+      57724,
+      38
+    ],
+    [
+      "/assets/pine_tree_01-1.webp",
+      59592,
+      59892,
+      79
+    ],
+    [
+      "/assets/fir_sapling-0.webp",
+      86274,
+      86574,
+      79
+    ],
+    [
+      "/assets/fir_sapling-1.webp",
+      84280,
+      84580,
+      86
+    ],
+    [
+      "/assets/fir_tree_01-sprays.json",
+      9833,
+      10133,
+      50
+    ],
+    [
+      "/assets/pine_tree_01-sprays.json",
+      15869,
+      16169,
+      45
+    ],
+    [
+      "/vendor/libs/draco/draco_wasm_wrapper.js",
+      58456,
+      58756,
+      9
+    ],
+    [
+      "/vendor/libs/draco/draco_decoder.wasm",
+      192420,
+      192720,
+      10
+    ],
+    [
+      "/vendor/libs/basis/basis_transcoder.js",
+      57529,
+      57829,
+      14
+    ],
+    [
+      "/vendor/libs/basis/basis_transcoder.wasm",
+      527333,
+      527633,
+      23
+    ],
+    [
+      "/assets/forest_ground_04_normal.webp",
+      195444,
+      195744,
+      19
+    ],
+    [
+      "/assets/forest_ground_04_rough.webp",
+      11532,
+      11832,
+      13
+    ],
+    [
+      "/assets/dry_river_pebbles_color.webp",
+      279780,
+      280080,
+      19
+    ],
+    [
+      "/assets/dry_river_pebbles_normal.webp",
+      359842,
+      360142,
+      25
+    ],
+    [
+      "/assets/dry_river_pebbles_rough.webp",
+      98990,
+      99290,
+      25
+    ],
+    [
+      "/assets/dry_river_pebbles_ao.webp",
+      210544,
+      210844,
+      75
+    ],
+    [
+      "/assets/rock_face_03_color.webp",
+      308870,
+      309170,
+      75
+    ],
+    [
+      "/assets/rock_face_03_normal.webp",
+      384588,
+      384888,
+      75
+    ],
+    [
+      "/assets/rock_face_03_rough.webp",
+      150566,
+      150866,
+      75
+    ],
+    [
+      "/assets/rock_face_03_ao.webp",
+      175322,
+      175622,
+      79
+    ],
+    [
+      "/assets/log-bark.webp",
+      191284,
+      191584,
+      83
+    ],
+    [
+      "/assets/audio/river.mp3",
+      160539,
+      160839,
+      21
+    ],
+    [
+      "/assets/audio/wind.mp3",
+      160697,
+      160997,
+      20
+    ],
+    [
+      "/assets/audio/birds.mp3",
+      192513,
+      192813,
+      28
+    ],
+    [
+      "/assets/audio/rain.mp3",
+      210591,
+      210891,
+      28
+    ],
+    [
+      "/assets/audio/waterfall.mp3",
+      88650,
+      88950,
+      27
+    ],
+    [
+      "/assets/audio/rapids.mp3",
+      128565,
+      128865,
+      27
+    ],
+    [
+      "/assets/audio/paddle.mp3",
+      7984,
+      8284,
+      33
+    ],
+    [
+      "/assets/audio/wood.mp3",
+      10074,
+      10374,
+      33
+    ]
+  ],
+  "bytes": 11442701
+}

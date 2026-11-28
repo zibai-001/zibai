@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="驾驶单人皮划艇，在林间峡谷的浅滩、急流和瀑布中顺流而下。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="river.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.js"}}</script>
+  <title>RIVER</title>
+</head>
+<body>
+  <main id="stage">
+    <canvas id="river" tabindex="0" aria-label="皮划艇漂流场景"></canvas>
+    <section id="landing" aria-label="主菜单">
+      <div class="cover" aria-hidden="true"></div>
+      <div class="main-menu">
+        <h1>RIVER</h1>
+        <button id="start" class="primary">开始漂流</button>
+        <p id="load" role="status" hidden></p>
+        <form id="route" class="preferences">
+          <label for="seed">河流种子</label>
+          <div class="seed-line">
+            <input id="seed" maxlength="24" value="0427" autocomplete="off" spellcheck="false">
+            <button type="button" id="shuffle" aria-label="随机生成种子" title="随机生成种子"><span aria-hidden="true">⤨</span></button>
+          </div>
+          <label for="quality">画质</label>
+          <select id="quality">
+            <option value="auto">自动</option><option value="high">高</option>
+            <option value="balanced">平衡</option><option value="low">低</option>
+          </select>
+          <label for="sound">环境声音</label>
+          <button type="button" id="sound" aria-pressed="true">开启</button>
+        </form>
+        <button id="help" class="text-button">操作说明</button>
+      </div>
+    </section>
+
+    <section id="hud" aria-label="漂流控制" hidden>
+      <div class="top">
+        <button id="pause" class="chip" aria-label="暂停" title="暂停"><span class="pause-icon" aria-hidden="true"></span></button>
+        <div class="tools">
+          <label class="visually-hidden" for="weather">天气</label>
+          <select id="weather" class="chip" title="天气">
+            <option value="clear">晴天</option><option value="clouds">阴天</option>
+            <option value="rain">雨天</option><option value="mist">雾天</option><option value="dusk">黄昏</option>
+          </select>
+          <button id="view" class="chip" aria-label="切换视角" title="切换视角 (V)">第三人称</button>
+          <button id="photo" class="chip" aria-label="进入摄影" title="摄影 (P)"><span class="camera-icon" aria-hidden="true"></span></button>
+        </div>
+      </div>
+
+      <div id="framing" aria-hidden="true" hidden></div>
+      <section id="camera-panel" class="panel" aria-label="摄影设置" hidden>
+        <div class="panel-head"><h2>摄影</h2><button id="photo-close" aria-label="退出摄影">×</button></div>
+        <label for="shot">相机</label>
+        <select id="shot"><option value="follow">第三人称</option><option value="pilot">第一人称</option><option value="free">自由相机</option></select>
+        <label for="lens">焦距 <output id="focal">28 mm</output></label>
+        <input id="lens" type="range" min="16" max="70" value="28">
+        <div class="photo-actions"><button id="hide">隐藏界面</button><button id="save" class="primary">保存 PNG</button></div>
+      </section>
+
+      <div id="touch" aria-label="触控划桨">
+        <button type="button" data-paddle="left" aria-label="左桨">左桨</button>
+        <button type="button" data-paddle="right" aria-label="右桨">右桨</button>
+      </div>
+      <div id="touch-camera" aria-label="自由相机移动" hidden>
+        <div><button data-move="KeyA" aria-label="向左">←</button><button data-move="KeyW" aria-label="向前">↑</button><button data-move="KeyS" aria-label="向后">↓</button><button data-move="KeyD" aria-label="向右">→</button></div>
+        <div><button data-move="KeyE" aria-label="升高">升</button><button data-move="KeyQ" aria-label="降低">降</button></div>
+      </div>
+    </section>
+
+    <button id="restore" class="chip" hidden>显示界面</button>
+    <output id="toast" role="status" hidden></output>
+
+    <dialog id="pause-panel" class="panel">
+      <h2>已暂停</h2>
+      <button id="resume" class="primary">继续漂流</button>
+      <button id="recover">回到航道</button>
+      <button id="menu">主菜单</button>
+    </dialog>
+    <dialog id="instructions" class="panel">
+      <div class="panel-head"><h2>操作说明</h2><button id="help-close" aria-label="关闭操作说明">×</button></div>
+      <dl>
+        <dt>左 / 右划桨</dt><dd><kbd>A</kbd> <kbd>D</kbd>。长按连续划桨，同时按两侧交替划桨。</dd>
+        <dt>观察</dt><dd>拖动画面，按 <kbd>V</kbd> 切换视角。</dd>
+        <dt>摄影</dt><dd><kbd>P</kbd>。自由相机用 <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 移动，<kbd>Q</kbd> / <kbd>E</kbd> 升降。<kbd>H</kbd> 隐藏界面。</dd>
+      </dl>
+      <nav aria-label="项目文件">
+        <a href="README.md" target="_blank" rel="noopener">运行说明</a>
+        <a href="credits/ASSETS.md" target="_blank" rel="noopener">素材与许可</a>
+        <a href="QA_REPORT.md" target="_blank" rel="noopener">验收报告</a>
+        <a href="review/">画面对照</a>
+      </nav>
+    </dialog>
+  </main>
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
